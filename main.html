@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+
+<meta charset="UTF-8">
+<title>VærNå</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+
+<div class="logo">
+☁ VærNå
+</div>
+
+<div class="location">
+Oslo, Norge
+</div>
+
+<button class="refresh" onclick="loadWeather()">
+⟳ Oppdater
+</button>
+
+</header>
+
+<main>
+
+<div class="temperature" id="temp">
+--
+</div>
+
+<div class="weather" id="weather">
+Laster vær...
+</div>
+
+<div class="stats">
+
+<div class="stat" id="wind">
+🌬 Vind --
+</div>
+
+<div class="stat" id="humidity">
+💧 Luftfuktighet --
+</div>
+
+<div class="stat" id="pressure">
+📊 Lufttrykk --
+</div>
+
+</div>
+
+<h2>Vær de neste 24 timene</h2>
+
+<div class="hours" id="hours">
+
+</div>
+
+<div class="days" id="days">
+
+</div>
+
+</main>
+
+<footer>
+Data levert av Open-Meteo
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
